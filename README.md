@@ -9,13 +9,10 @@ The stock driver gives such a bulb the profile `switch-level` with the category 
 1. Install the driver on the hub.
 2. Open the bulb in the app, choose Driver, Select different driver, and pick Stoeckie Zigbee Light.
 
-The driver writes the manufacturer and model of each bulb to the hub log, so a bulb can get its own fingerprint.
-
 ## Fingerprints
 
-| Manufacturer | Model |
-|---|---|
-| Trust International B.V. | AD-DimmableLight3001 (not confirmed yet) |
-| Trust International B.V. | ZLL-DimmableLigh (not confirmed yet) |
+| Manufacturer | Model | Seen on |
+|---|---|---|
+| Trust International B.V. | ZLL-DimmableLigh | Trust dimmable outdoor light |
 
-A temporary generic fingerprint (on/off and level clusters) lets the owner pick the driver for a bulb whose model name is not known yet. It will be removed.
+Only bulbs with their own fingerprint land on this driver, so a new wall dimmer or plug still gets the stock driver. For another bulb: add its manufacturer and model (the driver writes both to the hub log).

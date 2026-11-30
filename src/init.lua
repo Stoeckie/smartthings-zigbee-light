@@ -8,7 +8,7 @@ local ZigbeeDriver = require "st.zigbee"
 local defaults = require "st.zigbee.defaults"
 local log = require "log"
 
-local BUILD = "2026-12-01a"
+local BUILD = "2026-12-01b"
 
 -- which bulb is this: needed to give it its own fingerprint
 local function who(device)

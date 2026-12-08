@@ -18,7 +18,7 @@ The stock driver gives such a bulb the profile `switch-level` with the category 
 Only bulbs with their own fingerprint land on this driver, so a new wall dimmer or plug still gets the stock driver. For another bulb: add its manufacturer and model (the driver writes both to the hub log).
 
 
-## Stoeckie Zigbee Plug (folder `plug`, build 2026-12-08b)
+## Stoeckie Zigbee Plug (folder `plug`, build 2026-12-08c)
 
 For Innr Zigbee plugs with power metering (OSP 240 outdoor plug, SP 120, SP 234, SP 240, SP 242, SP 244): on/off, power, energy, and a **pulse** timed by the hub.
 

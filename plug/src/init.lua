@@ -10,8 +10,9 @@ local ZigbeeDriver = require "st.zigbee"
 local defaults = require "st.zigbee.defaults"
 local zcl_clusters = require "st.zigbee.zcl.clusters"
 local log = require "log"
+local zb_const = require "st.zigbee.constants"
 
-local BUILD = "2026-12-08b"
+local BUILD = "2026-12-08c"
 local OnOff = zcl_clusters.OnOff
 
 local function who(device)
@@ -53,10 +54,19 @@ local function pulse(_, device)
   step(1)
 end
 
-local function init(_, device) who(device) end
+-- Innr reports energy in Wh without a divisor the defaults can use: 4.09 kWh showed as 4090 kWh (8-12-2026)
+local function scale(device)
+  device:set_field(zb_const.SIMPLE_METERING_DIVISOR_KEY, 1000, { persist = true })
+end
+
+local function init(_, device)
+  who(device)
+  scale(device)
+end
 
 local function fresh(_, device)
   who(device)
+  scale(device)
   pcall(function() device:configure() end)
   pcall(function() device:refresh() end)
 end

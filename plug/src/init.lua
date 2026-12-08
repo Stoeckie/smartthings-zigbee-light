@@ -11,7 +11,7 @@ local defaults = require "st.zigbee.defaults"
 local zcl_clusters = require "st.zigbee.zcl.clusters"
 local log = require "log"
 
-local BUILD = "2026-12-08a"
+local BUILD = "2026-12-08b"
 local OnOff = zcl_clusters.OnOff
 
 local function who(device)

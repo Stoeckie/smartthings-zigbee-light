@@ -18,9 +18,9 @@ The stock driver gives such a bulb the profile `switch-level` with the category 
 Only bulbs with their own fingerprint land on this driver, so a new wall dimmer or plug still gets the stock driver. For another bulb: add its manufacturer and model (the driver writes both to the hub log).
 
 
-## Stoeckie Zigbee Plug (folder `plug`, build 2026-12-08a)
+## Stoeckie Zigbee Plug (folder `plug`, build 2026-12-08b)
 
-For Innr Zigbee plugs with power metering (SP 120, SP 234, SP 240, SP 242, SP 244): on/off, power, energy, and a **pulse** timed by the hub.
+For Innr Zigbee plugs with power metering (OSP 240 outdoor plug, SP 120, SP 234, SP 240, SP 242, SP 244): on/off, power, energy, and a **pulse** timed by the hub.
 
 Why: some LED strings change mode when their power is switched off and on quickly. From the cloud the time in between varies by a few hundred milliseconds, so it hits or misses. **Push** (capability Momentary, also in routines) makes the hub switch the plug off, wait, and switch it on again, with the same off time every time.
 

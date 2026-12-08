@@ -1,0 +1,6 @@
+name: "Stoeckie Zigbee Plug"
+packageKey: "stoeckie-zigbee-plug"
+description: "Innr Zigbee plugs with power metering, plus a pulse: off for a set time and on again, timed by the hub (to step LED string controllers to their next mode)"
+vendorSupportInformation: "https://github.com/Stoeckie"
+permissions:
+  zigbee: {}

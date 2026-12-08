@@ -1,0 +1,46 @@
+name: stoeckie-plug-pulse
+components:
+  - id: main
+    capabilities:
+      - id: switch
+        version: 1
+      - id: momentary
+        version: 1
+      - id: powerMeter
+        version: 1
+      - id: energyMeter
+        version: 1
+      - id: firmwareUpdate
+        version: 1
+      - id: refresh
+        version: 1
+    categories:
+      - name: SmartPlug
+preferences:
+  - name: pulseOffMs
+    title: "Pulse: off time (ms)"
+    description: "How long Push switches the power off before switching it on again"
+    required: true
+    preferenceType: integer
+    definition:
+      minimum: 50
+      maximum: 5000
+      default: 500
+  - name: pulseCount
+    title: "Pulse: how many times"
+    description: "Off and on this many times per Push"
+    required: true
+    preferenceType: integer
+    definition:
+      minimum: 1
+      maximum: 9
+      default: 1
+  - name: pulseGapMs
+    title: "Pulse: on time between pulses (ms)"
+    description: "Only used when Pulse how many times is more than 1"
+    required: true
+    preferenceType: integer
+    definition:
+      minimum: 50
+      maximum: 5000
+      default: 500

@@ -1,0 +1,27 @@
+# Innr plugs with power metering. The stock Zigbee Switch driver knows them only as a generic metered dimmer.
+zigbeeManufacturer:
+  - id: "innr/SP 120"
+    deviceLabel: Innr Plug
+    manufacturer: innr
+    model: SP 120
+    deviceProfileName: stoeckie-plug-pulse
+  - id: "innr/SP 234"
+    deviceLabel: Innr Plug
+    manufacturer: innr
+    model: SP 234
+    deviceProfileName: stoeckie-plug-pulse
+  - id: "innr/SP 240"
+    deviceLabel: Innr Plug
+    manufacturer: innr
+    model: SP 240
+    deviceProfileName: stoeckie-plug-pulse
+  - id: "innr/SP 242"
+    deviceLabel: Innr Plug
+    manufacturer: innr
+    model: SP 242
+    deviceProfileName: stoeckie-plug-pulse
+  - id: "innr/SP 244"
+    deviceLabel: Innr Plug
+    manufacturer: innr
+    model: SP 244
+    deviceProfileName: stoeckie-plug-pulse
